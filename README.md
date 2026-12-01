@@ -82,6 +82,7 @@ Evaluation set: **10 QA pairs** from the FinanceBench open-source subset (`finan
 ```
 hybrid-rag-finance/
 ├── demo.ipynb                                    # full pipeline (parse → index → retrieve → fuse)
+├── requirements.txt                              # pinned dependencies
 ├── datasets/
 │   ├── pdfs/                                     # source 10-K filings
 │   ├── data/
