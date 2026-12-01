@@ -95,10 +95,10 @@ hybrid-rag-finance/
 
 ## Getting started
 
-**Requirements:** Python 3.13+, plus:
+**Requirements:** Python 3.13+ (see `requirements.txt`)
 
 ```bash
-pip install pymupdf nltk rank-bm25 sentence-transformers numpy jupyter
+pip install -r requirements.txt
 ```
 
 **Run:**
