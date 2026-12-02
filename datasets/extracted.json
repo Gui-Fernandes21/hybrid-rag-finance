@@ -1,0 +1,162 @@
+[
+	{
+		"company": "3M",
+		"doc_name": "3M_2018_10K",
+		"question_reasoning": "Information extraction",
+		"question": "What is the FY2018 capital expenditure amount (in USD millions) for 3M? Give a response to the question by relying on the details shown in the cash flow statement.",
+		"answer": "$1577.00",
+		"justification": "The metric capital expenditures was directly extracted from the company 10K. The line item name, as seen in the 10K, was: Purchases of property, plant and equipment (PP&E).",
+		"evidence": [
+			{
+				"doc_name": "3M_2018_10K",
+				"evidence_page_num": 59
+			}
+		]
+	},
+	{
+		"company": "3M",
+		"doc_name": "3M_2018_10K",
+		"question_reasoning": "Information extraction",
+		"question": "Assume that you are a public equities analyst. Answer the following question by primarily using information that is shown in the balance sheet: what is the year end FY2018 net PPNE for 3M? Answer in USD billions.",
+		"answer": "$8.70",
+		"justification": "The metric ppne, net was directly extracted from the company 10K. The line item name, as seen in the 10K, was: Property, plant and equipment \u00e2\u0080\u0094 net.",
+		"evidence": [
+			{
+				"doc_name": "3M_2018_10K",
+				"evidence_page_num": 57
+			}
+		]
+	},
+	{
+		"company": "3M",
+		"doc_name": "3M_2022_10K",
+		"question_reasoning": "Logical reasoning (based on numerical reasoning)",
+		"question": "Is 3M a capital-intensive business based on FY2022 data?",
+		"answer": "No, the company is managing its CAPEX and Fixed Assets pretty efficiently, which is evident from below key metrics:\nCAPEX\/Revenue Ratio: 5.1%\nFixed assets\/Total Assets: 20%\nReturn on Assets= 12.4%",
+		"justification": "CAPEX\/Revenue\nFixed Assets\/Total Assets\nROA=Net Income\/Total Assets",
+		"evidence": [
+			{
+				"doc_name": "3M_2022_10K",
+				"evidence_page_num": 47
+			},
+			{
+				"doc_name": "3M_2022_10K",
+				"evidence_page_num": 49
+			},
+			{
+				"doc_name": "3M_2022_10K",
+				"evidence_page_num": 51
+			}
+		]
+	},
+	{
+		"company": "3M",
+		"doc_name": "3M_2022_10K",
+		"question_reasoning": "Logical reasoning (based on numerical reasoning) OR Numerical reasoning OR Logical reasoning",
+		"question": "What drove operating margin change as of FY2022 for 3M? If operating margin is not a useful metric for a company like this, then please state that and explain why.",
+		"answer": "Operating Margin for 3M in FY2022 has decreased by 1.7% primarily due to: \n-Decrease in gross Margin\n-mostly one-off charges including Combat Arms Earplugs litigation, impairment related to exiting PFAS manufacturing, costs related to exiting Russia and divestiture-related restructuring\ncharges",
+		"justification": null,
+		"evidence": [
+			{
+				"doc_name": "3M_2022_10K",
+				"evidence_page_num": 26
+			}
+		]
+	},
+	{
+		"company": "3M",
+		"doc_name": "3M_2022_10K",
+		"question_reasoning": null,
+		"question": "If we exclude the impact of M&A, which segment has dragged down 3M's overall growth in 2022?",
+		"answer": "The consumer segment shrunk by 0.9% organically.",
+		"justification": null,
+		"evidence": [
+			{
+				"doc_name": "3M_2022_10K",
+				"evidence_page_num": 24
+			}
+		]
+	},
+	{
+		"company": "Activision Blizzard",
+		"doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+		"question_reasoning": "Numerical reasoning",
+		"question": "What is the FY2019 fixed asset turnover ratio for Activision Blizzard? Fixed asset turnover ratio is defined as: FY2019 revenue \/ (average PP&E between FY2018 and FY2019). Round your answer to two decimal places. Base your judgments on the information provided primarily in the statement of income and the statement of financial position.",
+		"answer": "24.26",
+		"justification": "The metric in question was calculated using other simpler metrics. The various simpler metrics (from the current and, if relevant, previous fiscal year(s)) used were:\n\nMetric 1: Total revenue. This metric was located in the 10K as a single line item named: Total net revenues.\n\nMetric 2: Ppne, net. This metric was located in the 10K as a single line item named: Property and equipment, net.",
+		"evidence": [
+			{
+				"doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+				"evidence_page_num": 68
+			},
+			{
+				"doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+				"evidence_page_num": 69
+			}
+		]
+	},
+	{
+		"company": "Activision Blizzard",
+		"doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+		"question_reasoning": "Numerical reasoning",
+		"question": "What is the FY2017 - FY2019 3 year average of capex as a % of revenue for Activision Blizzard? Answer in units of percents and round to one decimal place. Calculate (or extract) the answer from the statement of income and the cash flow statement.",
+		"answer": "1.9%",
+		"justification": "The metric in question was calculated using other simpler metrics. The various simpler metrics (from the current and, if relevant, previous fiscal year(s)) used were:\n\nMetric 1: Capital expenditures. This metric was located in the 10K as a single line item named: Capital expenditures.\n\nMetric 2: Total revenue. This metric was located in the 10K as a single line item named: Total net revenues.",
+		"evidence": [
+			{
+				"doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+				"evidence_page_num": 69
+			},
+			{
+				"doc_name": "ACTIVISIONBLIZZARD_2019_10K",
+				"evidence_page_num": 72
+			}
+		]
+	},
+	{
+		"company": "Adobe",
+		"doc_name": "ADOBE_2017_10K",
+		"question_reasoning": "Numerical reasoning",
+		"question": "What is the FY2017 operating cash flow ratio for Adobe? Operating cash flow ratio is defined as: cash from operations \/ total current liabilities. Round your answer to two decimal places. Please utilize information provided primarily within the balance sheet and the cash flow statement.",
+		"answer": "0.83",
+		"justification": "The metric in question was calculated using other simpler metrics. The various simpler metrics (from the current and, if relevant, previous fiscal year(s)) used were:\n\nMetric 1: Cash from operations. This metric was located in the 10K as a single line item named: Net cash provided by operating activities.\n\nMetric 2: Total current liabilities. This metric was located in the 10K as a single line item named: Total current liabilities.",
+		"evidence": [
+			{
+				"doc_name": "ADOBE_2017_10K",
+				"evidence_page_num": 56
+			},
+			{
+				"doc_name": "ADOBE_2017_10K",
+				"evidence_page_num": 60
+			}
+		]
+	},
+	{
+		"company": "Adobe",
+		"doc_name": "ADOBE_2022_10K",
+		"question_reasoning": "Numerical reasoning OR information extraction",
+		"question": "Does Adobe have an improving operating margin profile as of FY2022? If operating margin is not a useful metric for a company like this, then state that and explain why.",
+		"answer": "No the operating margins of Adobe have recently declined from 36.8% in FY 2021 to 34.6% in FY2022. A drop by 2.2% in a year.",
+		"justification": "6098\/16388\n5802\/14573",
+		"evidence": [
+			{
+				"doc_name": "ADOBE_2022_10K",
+				"evidence_page_num": 53
+			}
+		]
+	},
+	{
+		"company": "Adobe",
+		"doc_name": "ADOBE_2022_10K",
+		"question_reasoning": null,
+		"question": "Does Adobe have an improving Free cashflow conversion as of FY2022?",
+		"answer": "Yes, the FCF conversion (using net income as the denominator) for Adobe has improved by ~13% from 143% in 2021 to 156% in 2022",
+		"justification": "FCF Conversion: (Net cash provided by operating activities - Purchases of property and equipment)\/Net income\n(7838-442)\/4756\n(7230-348)\/4822",
+		"evidence": [
+			{
+				"doc_name": "ADOBE_2022_10K",
+				"evidence_page_num": 56
+			}
+		]
+	}
+]
